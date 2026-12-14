@@ -258,9 +258,9 @@ engine source is right there).
 | Platform                   | How                                                            | Status    |
 |----------------------------|----------------------------------------------------------------|-----------|
 | RHEL 8+ / Rocky Linux      | RPM package, installs under `/opt/WillianBR/vfbt`              | Testing   |
-| Debian / Ubuntu / Zorin OS | DEB package                                                    | Planned   |
-| Windows 10 / 11 x64        | Installer with FreeBASIC and the GNU toolchain bundled         | Planned   |
-| From source                | `make release` (Linux) or MSYS2 MINGW64 (Windows). See `docs/` | Available |
+| Debian / Ubuntu / Zorin OS | DEB package                                                    | Testing   |
+| Windows 10 / 11 x64        | Installer with FreeBASIC and the GNU toolchain bundled         | Testing   |
+| From source                | `make release` (Linux) or MSYS2 MINGW64 (Windows). See `docs/` | Planned  |
 
 The FreeBASIC compiler and the toolchain are **bundled and tested together**: you shouldn't have to hunt for
 parts on the internet.
