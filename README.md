@@ -438,6 +438,12 @@ Yes. But it's now available in truecolor, with a fallback to 256 colors.
 
 ---
 
+<div align="center">
+
+[![Buy me a coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/willianbr)
+
+</div>
+
 <p align="center">
   <i>Visual FreeBasic for Terminal: the power of Visual Basic, the freedom of FreeBASIC,<br>
   and the ubiquity of the terminal.</i><br><br>
